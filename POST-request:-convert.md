@@ -42,3 +42,5 @@ Converts a youtube video into mp3 or mp4
 |-----------|-------------|-------------|
 | error	| boolean, true |  Whether or not an error occured |
 | message | string | A description of the error |
+OR
+| error_messages | object | An object with arrays according to which field has an validation error |
