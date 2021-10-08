@@ -100,9 +100,11 @@ Request parameters:
 }
 ```
 
-### Error response (status 422)
+### Error response (status 400)
 
 | Parameter	| Type | Description |
 |-----------|-------------|-------------|
 | error	| boolean, true |  Whether or not an error occured |
 | message | string | A description of the error |
+OR
+| error_messages | object | An object with arrays according to which field has an validation error |
