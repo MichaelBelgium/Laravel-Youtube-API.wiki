@@ -36,7 +36,7 @@ Converts a youtube video into mp3 or mp4
 }
 ```
 
-### Error response (status 422)
+### Error response (status 400)
 
 | Parameter	| Type | Description |
 |-----------|-------------|-------------|
